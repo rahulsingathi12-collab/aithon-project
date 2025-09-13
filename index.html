@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalized Study System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Personalized Study System</h1>
+        </header>
+
+        <main>
+            <!-- Document Processing Section -->
+            <section id="doc-processing">
+                <h2>1. Document Processing</h2>
+                <input type="file" id="document-upload" accept=".pdf,.txt">
+                <button id="process-doc-btn">Process Document</button>
+                <div id="processed-content" class="content-box hidden">
+                    <h3>Extracted Text:</h3>
+                    <p id="extracted-text"></p>
+                </div>
+            </section>
+
+            <!-- Automated Assessment Section -->
+            <section id="assessment-generator" class="hidden">
+                <h2>2. Automated Assessment</h2>
+                <button id="generate-quiz-btn">Generate Quiz</button>
+                <div id="quiz-area" class="content-box hidden">
+                    <!-- Quiz questions will be dynamically inserted here -->
+                </div>
+                <button id="submit-quiz-btn" class="hidden">Submit Quiz</button>
+            </section>
+
+            <!-- Progress Analytics Section -->
+            <section id="analytics-panel" class="hidden">
+                <h2>3. Progress Analytics</h2>
+                <div class="content-box">
+                    <p>Track your progress here.</p>
+                    <canvas id="progress-chart"></canvas>
+                </div>
+            </section>
+
+            <!-- AI Recommendations Section -->
+            <section id="ai-recommendations" class="hidden">
+                <h2>4. AI Recommendations</h2>
+                <div id="recommendations-list" class="content-box">
+                    <!-- Recommendations will be dynamically inserted here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
